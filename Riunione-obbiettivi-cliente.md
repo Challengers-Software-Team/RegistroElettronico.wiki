@@ -10,7 +10,7 @@ Durante questa riunione svoltasi il 17 Dicembre 2019 con lo scopo di definire tu
 Durante questa riunione quindi e emerso che i nostri clienti hanno bisogno di un App (oppure una WebApp) che comunichi con un database (visualizzare, modificare e inserire). I dati di cui hanno bisogno sono i seguenti:
 
 <strong>Dati dell Singolo utente</strong>:
-* Dati anagrafici (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza)
+* Dati anagrafici (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, Sesso)
 * Hanno anche specificato una preferenza a salvare una foto formato "fototessera"
 
 Questi sono i dati che hanno specificato devono essere salvati per ogni utente. I tipi di Utenti specificati dall'cliente sono 4:
