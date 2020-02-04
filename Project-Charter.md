@@ -10,6 +10,16 @@ Il progetto sarà diviso in front-hand e back-hand. I dati degli studenti verran
 Ci saranno 4 tipi di login diversi in base alle categorie assegnate alla consegna delle credenziali di accesso:
 -Uno studente può accedere solamente ai suoi voti e alle sue assenze e non può modificare nessun dato
 -Un genitore può accedere ai voti, alle assenze e alle note prese dal proprio figlio e non può modificare nessun dato
--Un insegnante invece può inserire voti, note e assenze inerenti ad un alunno
+-Un insegnante invece può inserire voti, note, assenze e ritardi inerenti ad un alunno
 -Il preside può invece accedere e modificare tutti i dati riguardanti sia studenti che insegnanti.
+
+I voti appariranno a tutto schermo e si potranno visualizzare tutti i voti inseriti durante l'anno, stessa cosa con assenze e ritardi.
+
+# Obbiettivi
+
+La gestione di voti e assenze degli alunni
+
+Il software deve essere in grado di memorizzare in modo permanente dati come : 
+(Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, sesso) riferiti sia a studenti che insegnanti. 
+
 
