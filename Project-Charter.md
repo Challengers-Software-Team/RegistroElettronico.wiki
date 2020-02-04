@@ -17,11 +17,12 @@ I voti appariranno a tutto schermo e si potranno visualizzare tutti i voti inser
 
 # Obbiettivi
 
-La gestione di voti e assenze degli alunni
+Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono : 
 
+La gestione dei voti, assenze, e note degli studenti.
 Il software deve essere in grado di memorizzare in modo permanente dati come : 
 (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, sesso) riferiti sia a studenti che insegnanti. 
-Il Software deve anche calcolare grafici/percentuali sui dati, ad esempio, calcolare la percentuale di assenze sul monte ore, oppure quante ore di assenza può ancora fare lo studente prima che superi il 25%. Inoltre deve anche calcolare la media totale oppure del singolo quadrimestre dei voti ottenuti dallo studente.
+Deve inoltre calcolare grafici/percentuali sui dati, ad esempio, calcolare la percentuale di assenze sul monte ore, oppure quante ore di assenza può ancora fare lo studente prima che superi il 25%. Inoltre deve anche calcolare la media totale oppure del singolo quadrimestre dei voti ottenuti dallo studente.
 
 
 
