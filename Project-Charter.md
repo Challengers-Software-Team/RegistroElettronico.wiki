@@ -24,7 +24,7 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 * Il Software deve essere in grado di sopportare un tipo di login, questo perché ogni tipo di utente ha dei permessi, ES: Studente può (solo) visualizzare le sue presenze e i suoi dati
 * Il Software deve essere capace di calcolare (su richiesta di un utente) piccoli grafici/percentuali sui dati, ad esempio calcolare la media dei voti, la percentuale di assenze sul monte ore oppure quante ore di assenza puo ancora fare lo studente prima che superi il 25%
 
-**Dati dell Singolo utente: **
+**Dati del singolo utente**
 * Dati anagrafici (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, Sesso)
 * salvare una foto formato "fototessera"
 
