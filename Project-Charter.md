@@ -52,7 +52,7 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 # Matrice delle Resposnibilta' (RACI)
 
 # Pianificazione temporale
-
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Project_Management_Plan.png)
 
 # Analisi dei rischi
 
