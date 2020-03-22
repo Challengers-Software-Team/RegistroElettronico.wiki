@@ -48,6 +48,13 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 # Procedure di verifica dell'avanzamento dei lavori
 
 # Analisi Risorse
+In totale saranno disponibili 3 persone, ogni persona (Gradinaru, Bozzo, Benvenuti) avra' piu' ruoli durante il corso dello sviluppo.
+
+* Tech Manager (Gradinaru)
+* Project Manager (Bozzo)
+* Lead Designer (Benvenuti)
+3x Sviluppatori codice/Manuali (Gradinaru, Bozzo, Benvenuti)
+Saranno necessari 1 PC e un metodo di accesso a internet per ogni sviluppatore.
 
 # Matrice delle Resposnibilta' (RACI)
 
