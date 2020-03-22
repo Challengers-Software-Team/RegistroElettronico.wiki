@@ -28,7 +28,7 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 * Dati anagrafici (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, Sesso)
 * salvare una foto formato "fototessera"
 
-Ci saranno 4 tipi di utenti : 
+**Ci saranno 4 tipi di utenti : **
 * Studente: Puo visualizzare i suoi dati, per questo utente sara inoltre necessario memorizzare le presenze (Giornaliere) a scuola, i voti e le eventuali note
 * Genitore: Puo visualizzare i dati del proprio Studente
 * Insegnate: Puo modificare: voti, presenze, note. Aggiungere voti, note. Tutto questo solo ai propri Studenti, dei quali possono visualizzarne anche i dati.
