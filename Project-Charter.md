@@ -35,5 +35,11 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 
 # Attori principali e il loro ruolo (STAKEHOLDERS) 
 
+* Project Manager : Benvenuti, Bozzo, Gradinaru
+* Cliente : Old Sport Company
+* Sviluppatori : Benvenuti, Bozzo, Gradinaru
+* Autori documentazione : Benvenuti, Bozzo, Gradinaru
+* Utenti : Alunni professori e genitori che utilizzeranno il registro
+
 
 
