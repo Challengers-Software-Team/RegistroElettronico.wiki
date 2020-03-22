@@ -19,10 +19,20 @@ I voti appariranno a tutto schermo e si potranno visualizzare tutti i voti inser
 
 Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono : 
 
-La gestione dei voti, assenze, e note degli studenti.
-Il software deve essere in grado di memorizzare in modo permanente dati come : 
-(Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, sesso) riferiti sia a studenti che insegnanti. 
-Deve inoltre calcolare grafici/percentuali sui dati, ad esempio, calcolare la percentuale di assenze sul monte ore, oppure quante ore di assenza può ancora fare lo studente prima che superi il 25%. Inoltre deve anche calcolare la media totale oppure del singolo quadrimestre dei voti ottenuti dallo studente.
+* Il Registro elettronico deve poter memorizzare i dati di tutti gli studenti
+* Il Software deve avere un interfaccia grafica semplice e intuitiva, per facilitare l'utilizzo agli insegnati
+* Il Software deve essere in grado di sopportare un tipo di login, questo perché ogni tipo di utente ha dei permessi, ES: Studente può (solo) visualizzare le sue presenze e i suoi dati
+* Il Software deve essere capace di calcolare (su richiesta di un utente) piccoli grafici/percentuali sui dati, ad esempio calcolare la media dei voti, la percentuale di assenze sul monte ore oppure quante ore di assenza puo ancora fare lo studente prima che superi il 25%
+
+**Dati dell Singolo utente: **
+* Dati anagrafici (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, Sesso)
+* salvare una foto formato "fototessera"
+
+Ci saranno 4 tipi di utenti : 
+* Studente: Puo visualizzare i suoi dati, per questo utente sara inoltre necessario memorizzare le presenze (Giornaliere) a scuola, i voti e le eventuali note
+* Genitore: Puo visualizzare i dati del proprio Studente
+* Insegnate: Puo modificare: voti, presenze, note. Aggiungere voti, note. Tutto questo solo ai propri Studenti, dei quali possono visualizzarne anche i dati.
+
 
 
 
