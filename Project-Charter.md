@@ -33,6 +33,7 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 * Genitore: Puo visualizzare i dati del proprio Studente
 * Insegnate: Puo modificare: voti, presenze, note. Aggiungere voti, note. Tutto questo solo ai propri Studenti, dei quali possono visualizzarne anche i dati.
 
+# Attori principali e il loro ruolo (STAKEHOLDERS) 
 
 
 
