@@ -41,5 +41,21 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 * Autori documentazione : Benvenuti, Bozzo, Gradinaru
 * Utenti : Alunni professori e genitori che utilizzeranno il registro
 
+# Ambito 
+
+# WBS 
+
+# Procedure di verifica dell'avanzamento dei lavori
+
+# Analisi Risorse
+
+# Matrice delle Resposnibilta' (RACI)
+
+# Pianificazione temporale
+
+# Analisi dei rischi
+
+# Analisi dei costi
+
 
 
