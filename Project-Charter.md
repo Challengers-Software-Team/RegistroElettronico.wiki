@@ -53,6 +53,7 @@ Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono :
 
 # Pianificazione temporale
 
+
 # Analisi dei rischi
 
 # Analisi dei costi
