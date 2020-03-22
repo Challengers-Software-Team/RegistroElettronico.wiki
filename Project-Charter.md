@@ -63,7 +63,11 @@ Saranno necessari 1 PC e un metodo di accesso a internet per ogni sviluppatore.
 
 # Analisi dei rischi
 
+In questo progetto i rischi sono molto bassi. In quanto ogni sviluppatore lavorera da casa, i rischi sono i seguenti:
+
+1. Problemi tecnici (sostituzione PC)
+2. Problemi di salute (malattia sviluppatori)
+3. Calamita' naturali (corona virus)
+4. Inesperienza team di sviluppo
+
 # Analisi dei costi
-
-
-
