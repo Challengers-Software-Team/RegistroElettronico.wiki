@@ -54,16 +54,27 @@ Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabi
 - Dovrà essere in grado di effettuare ogni tipologia di login, questo poichè ogni tipo di utente ha degli specifici permessi.
 - Dovrà essere in grado di poter calcolare : la media delle valutazioni ottenute da ogni studente nelle relative materie e  la percentuale di ore di assenza che quest'ultimo ha effettuato.
 - Dovrà consentire di poter memorizzare i dati di tutti gli studenti;
+
 **Dati studente** : 
+
 --> **fototessera**
+
 --> Nome
+
 --> Cognome
+
 --> Sesso
+
 --> Data di nascita
+
 --> Luogo di nascita
+
 --> Codice Fiscale 
+
 --> Luogo di residenza
+
 --> Indirizzo di residenza
+
 
 
 
