@@ -38,13 +38,13 @@ Questo vorrà dire che, i dati specifici di ogni singolo studente, verranno salv
 Inoltre nella Home del software verrà richiesta un'autenticazione attraverso l'utilizzo di un username e di una password, assegnate al momento della consegna delle credenziali di accesso. 
 In fase di autenticazione da parte di un utente, potranno avvenire 4 tipi diversi di log-in, stabiliti dall'amministrazione software, rispettando dei criteri prestabiliti. 
 Si potranno verificare quindi le seguenti situazioni:  
-- Uno **studente**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> Non gli sarà consentito modificare nessun dato.
+- Uno **studente**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> **Non gli sarà consentito modificare nessun dato.**
 
-- Un **genitore**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> Non gli sarà consentito modificare nessun dato.
+- Un **genitore**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> **Non gli sarà consentito modificare nessun dato.**
 
-- Un **docente**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> Gli sarà consentito di modificare ogni dato.
+- Un **docente**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> **Gli sarà consentito di modificare ogni dato riguardante uno studente.**
 
-- Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e modificare tutti i dati riguardanti gli studenti e i docenti.
+- Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e **gli sarà consentito modificare tutti i dati riguardanti gli studenti e i docenti.**
 
 
 
