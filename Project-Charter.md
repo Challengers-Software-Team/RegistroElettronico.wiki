@@ -48,7 +48,7 @@ Si potranno verificare quindi le seguenti situazioni:
 
 
 
-# Obbiettivi
+# Obiettivi/Specifiche
 
 Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono : 
 
