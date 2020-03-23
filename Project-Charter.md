@@ -1,10 +1,15 @@
 # Idea (Azienda Committente) 
 L'obiettivo di questo progetto ha come scopo quello di modernizzare e rendere più efficiente l'utilizzo del Registro Cartaceo, in uso negli Istituti Scolastici, sostituendolo con quello Elettronico. 
+
 Il software, potrà essere utilizzato da 4 diverse categorie di utenti : Preside, Docente, Genitore e Alunno.
 Ogni individuo avrà accesso ad informazioni diverse in base ai permessi che lo sviluppatore avrà attribuito a quel tipo di categoria.
+
 Il nuovo registro scolastico, sarà dunque come specificato prima, elettronico, implementato su una piattaforma on-line, che la scuola italiana ha adottato in base a disposizioni di legge.
+
 Vi si potrà accedere tramite PC, Tablet e Smartphone*1, attraverso le credenziali di accesso univoco, fornite direttamente dalla segreteria didattica della scuola, costituite da un nome utente e da una password.
+
 Risulterà equivalente al registro tradizionale, ma con la differenza di poter offrire agli studenti e ai genitori la facoltà di poterlo consultare in qualsiasi momento della giornata in modo semplice e intuitivo. 
+
 Il REGISTRO ELETTRONICO che verrà fornito alla "OLD SPORT COMPANY", sarà quindi in grado di rendere visibili e sempre aggiornate informazioni riguardanti:
 - presenze e assenze;
 - voti delle interrogazioni e dei compiti in classe;
