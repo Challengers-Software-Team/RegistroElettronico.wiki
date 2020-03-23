@@ -1,45 +1,25 @@
 # Idea (Azienda Committente) 
+L'obiettivo di questo progetto ha come scopo quello di modernizzare e rendere più efficiente l'utilizzo del Registro Cartaceo, in uso negli Istituti Scolastici, sostituendolo con quello Elettronico. 
+Il software, potrà essere utilizzato da 4 diverse categorie di utenti : Preside, Docente, Genitore e Alunno.
+Ogni individuo avrà accesso ad informazioni diverse in base ai permessi che lo sviluppatore avrà attribuito a quel tipo di categoria.
+Il nuovo registro scolastico, sarà dunque come specificato prima, elettronico, implementato su una piattaforma on-line, che la scuola italiana ha adottato in base a disposizioni di legge.
+Vi si potrà accedere tramite PC, Tablet e Smartphone*1, attraverso le credenziali di accesso univoco, fornite direttamente dalla segreteria didattica della scuola, costituite da un nome utente e da una password.
+Risulterà equivalente al registro tradizionale, ma con la differenza di poter offrire agli studenti e ai genitori la facoltà di poterlo consultare in qualsiasi momento della giornata in modo semplice e intuitivo. 
+Il REGISTRO ELETTRONICO che verrà fornito alla "OLD SPORT COMPANY", sarà quindi in grado di rendere visibili e sempre aggiornate informazioni riguardanti:
+- presenze e assenze;
+- voti delle interrogazioni e dei compiti in classe;
+- ritardi, uscite anticipate e giustificazioni;
+- compiti assegnati e verifiche programmate;
+- orario delle lezioni;
+- pagelle in formato elettronico;
+- note dei docenti;
+- comunicazioni scolastiche.
 
-Lo scopo principale di questo progetto ha come obiettivo quello di modernizzare e rendere più efficiente l'utilizzo del Registro scolastico all'interno degli Istituti. progetto servirà a diminuire lo spreco di carta nella scuola ed a rendere molto più veloce l'inserimento di voti, assenze ecc.. 
-Permetterà inoltre ai genitori di essere a conoscenza in tempo reale della presenza o meno dei figli all'interno dell'istituto.
-L'applicazione potrà essere usata da 4 categorie di utenti : Preside, Insegnante, Genitore e Alunno. Ogni categoria avrà accesso ad informazioni diverse in base ai permessi che quella categoria possiede.
+Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo la gestione burocratica dell'insegnante.*2
 
-Uno degli scopi importanti,ma non fondamentali di questo progetto, è quello di dare un contributo notevole al nostro Pianeta Terra
+*Aventi come sistema operativo : Apple o Android.*1 
+*Ogni docente potrà accedere esclusivamente ai dati riguardanti le sue classi e le sue materie.*2
 
-Il registro elettronico scolastico è un registro on line, che la scuola italiana ha adottato in base a disposizioni di legge. Equivale al registro tradizionale ma offre qualche cosa in più, tra cui la possibilità di seguire l’andamento scolastico dei propri figli, gli argomenti svolti a scuola, avere traccia delle assenze o dei compiti assegnati.
-
-Tra questi, l'introduzione del registro elettronico nelle scuole nasce dall'esigenza di garantire una certa trasparenza sulle attività scolastiche e snellire la gestione burocratica dell'insegnante. Tuttavia, a distanza di ormai molti anni dal suo esordio, non sono mancati problemi di applicazione del nuovo strumento e battaglie legali.
-Approfondiamo il tema e nello specifico chiariamo cos'è il registro elettronico, come funziona, qual è la normativa di riferimento e quali sono i recenti sviluppi giurisprudenziali riguardo l'obbligatorietà del suo uso.
-
-REGISTRO ELETTRONICO: A COSA SERVE
-Il registro elettronico scolastico è una piattaforma online che permette al docente di inserire i principali dati sull'andamento scolastico dei propri alunni. In particolare il docente, tramite un pc o un tablet, può inserire informazioni su:
-
-presenza e assenze;
-voti delle interrogazioni e dei compiti in classe;
-ritardi, uscite anticipate e giustificazioni;
-compiti assegnati e verifiche programmate;
-orario delle lezioni;
-pagelle in formato elettronico;
-note dei docenti;
-comunicazioni scolastiche.
-È inoltre uno strumento utile nel rapporto scuola-famiglia. I genitori, infatti, possono accedere al registro e prendere visione di tutti le informazioni inerenti al rendimento scolastico del proprio figlio. Tramite il registro elettronico possono inoltre essere contattati dalla scuola stessa per eventuali colloqui. Per di più, Il registro elettronico ha molti vantaggi anche per gli studenti, i quali possono accedere sul registro per vedere tutti i compiti assegnati ed eventuali comunicazioni della scuola, oltre alla possibilità di visionare il proprio rendimento trascritto all'interno del registro online.
-
-REGISTRO ELETTRONICO: COME FUNZIONA
-L'accesso al registro elettronico è consentito solo attraverso dei dati che vengono forniti direttamente dalla scuola e sono costituiti da un nome utente e unapassword. Attraverso le credenziali, il docente accede esclusivamente ai dati riguardanti le sue classi e le sue materie.
-
-Registro elettronico per i genitori
-Le famiglie possono consultare in qualsiasi momento l'andamento del proprio figlio e avere informazioni generali sulla sua classe. Per accedere al registro elettronico anche per i genitori serve un nome utente e una password che solitamente vengono forniti dalle segreterie didattiche all'inizio del primo anno scolastico.
-
- 
-Le credenziali per accedervi sono fornite dalla scuola all’inizio del primo anno della primaria. Il registro elettronico può essere consultato via web da pc, oppure da smartphone con l’App per Apple o Android.
-
- 
- 
-Lo scopo del sistema di gestione dei voli online è facilitare la gestione dei voli e creare un'applicazione conveniente e facile da usare per i passeggeri, fornendo la possibilita' di acquistare i biglietti aerei da chiosco.
-
-Il sistema si basa su un database relazionale con le sue funzioni di gestione e prenotazione del volo. Avremo un server di database che supporta centinaia delle principali città del mondo e migliaia di voli della compagnia aerea. Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuitiva e facile da usare, insieme ai migliori prezzi disponibili.
-
-Inoltre la lista dei passeggeri di ogni volo potra' essere disponibile agli assistenti di volo che dovranno assicurarsi che tutti i passeggeri siano imbarcati.
 
 
 
