@@ -30,14 +30,7 @@ Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo
 
 
 
-
-
-
-
-
-
-# Risultati attesi
-
+# Risultati attesi (Azienda Committente)
 Il progetto sarà diviso in front-hand e back-hand. I dati degli studenti verranno salvati in un database grazie all'aiuto del programmatore back-hand, mentre il programmatore che si occupa della parte front-hand sarà colui che implementerà un interfaccia nel nostro programma. 
 Ci saranno 4 tipi di login diversi in base alle categorie assegnate alla consegna delle credenziali di accesso:
 -Uno studente può accedere ai suoi voti, alle sue assenze e alle note ma non può modificare nessun dato
