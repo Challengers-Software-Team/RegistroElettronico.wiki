@@ -44,7 +44,7 @@ Si potranno verificare quindi le seguenti situazioni:
 
 - Un **docente**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> **Gli sarà consentito di modificare ogni dato riguardante uno studente.**
 
-- Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e **gli sarà consentito modificare tutti i dati riguardanti gli studenti e i docenti.**
+- Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e **gli sarà consentito modificare ogni dato riguardante gli studenti e i docenti.**
 
 
 
