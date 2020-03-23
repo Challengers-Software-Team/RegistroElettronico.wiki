@@ -7,7 +7,7 @@ Ogni individuo avrà accesso ad informazioni diverse in base ai permessi che lo 
 
 Il nuovo registro scolastico, sarà dunque come specificato prima, elettronico, implementato su una piattaforma on-line, che la scuola italiana ha adottato in base a disposizioni di legge.
 
-Vi si potrà accedere tramite PC, Tablet e Smartphone*1, attraverso le credenziali di accesso univoco, fornite direttamente dalla segreteria didattica della scuola, costituite da un nome utente e da una password.
+Vi si potrà accedere tramite PC, Tablet e Smartphone***1**, attraverso le credenziali di accesso univoco, fornite direttamente dalla segreteria didattica della scuola, costituite da un nome utente e da una password.
 
 Risulterà equivalente al registro tradizionale, ma con la differenza di poter offrire agli studenti e ai genitori la facoltà di poterlo consultare in qualsiasi momento della giornata in modo semplice e intuitivo. 
 
@@ -21,11 +21,11 @@ Il REGISTRO ELETTRONICO che verrà fornito alla "OLD SPORT COMPANY", sarà quind
 - note dei docenti;
 - comunicazioni scolastiche.
 
-Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo la gestione burocratica dell'insegnante.*2
+Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo la gestione burocratica dell'insegnante.***2**
 
-*Aventi come sistema operativo : Apple o Android.*1 
+*Aventi come sistema operativo : Apple o Android.***1 **
 
-*Ogni docente potrà accedere esclusivamente ai dati riguardanti le sue classi e le sue materie.*2
+*Ogni docente potrà accedere esclusivamente ai dati riguardanti le sue classi e le sue materie.***2**
 
 
 
