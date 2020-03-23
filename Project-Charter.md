@@ -47,24 +47,42 @@ Si potranno verificare quindi le seguenti situazioni:
 - Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e **gli sarà consentito modificare ogni dato riguardante gli studenti e i docenti.**
 
 
-
 # Obiettivi/Specifiche
+Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabiliti in fase di colloquio con il cliente: 
+- Dovrà consentire agli utenti di potersi collegare alla piattaforma in qualsiasi momento della giornata;
+- Dovrà avere un interfaccia grafica semplice, familiare ed intuitiva, per poterne facilitare l'utilizzo all'utente.
+- Dovrà essere in grado di effettuare ogni tipologia di login, questo poichè ogni tipo di utente ha degli specifici permessi.
+- Dovrà essere in grado di poter calcolare : la media delle valutazioni ottenute da ogni studente nelle relative materie e  la percentuale di ore di assenza che quest'ultimo ha effettuato.
+- Dovrà consentire di poter memorizzare i dati di tutti gli studenti;
+**Dati studente** : 
+--> **fototessera**
+--> Nome
+--> Cognome
+--> Sesso
+--> Data di nascita
+--> Luogo di nascita
+--> Codice Fiscale 
+--> Luogo di residenza
+--> Indirizzo di residenza
 
-Gli obbiettivi che cerchiamo di raggiungere in questo progetto sono : 
 
-* Il Registro elettronico deve poter memorizzare i dati di tutti gli studenti
-* Il Software deve avere un interfaccia grafica semplice e intuitiva, per facilitare l'utilizzo agli insegnati
-* Il Software deve essere in grado di sopportare un tipo di login, questo perché ogni tipo di utente ha dei permessi, ES: Studente può (solo) visualizzare le sue presenze e i suoi dati
-* Il Software deve essere capace di calcolare (su richiesta di un utente) piccoli grafici/percentuali sui dati, ad esempio calcolare la media dei voti, la percentuale di assenze sul monte ore oppure quante ore di assenza puo ancora fare lo studente prima che superi il 25%
 
-**Dati del singolo utente**
-* Dati anagrafici (Nome, Cognome, CF, Data Nascita, Luogo Nascita, Luogo Residenza, Sesso)
-* salvare una foto formato "fototessera"
 
-**Ci saranno 4 tipi di utenti**
-* Studente: Puo visualizzare i suoi dati, per questo utente sara inoltre necessario memorizzare le presenze (Giornaliere) a scuola, i voti e le eventuali note
-* Genitore: Puo visualizzare i dati del proprio Studente
-* Insegnate: Puo modificare: voti, presenze, note. Aggiungere voti, note. Tutto questo solo ai propri Studenti, dei quali possono visualizzarne anche i dati.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Attori principali e il loro ruolo (STAKEHOLDERS) 
 
