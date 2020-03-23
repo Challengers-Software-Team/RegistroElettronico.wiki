@@ -23,9 +23,9 @@ Il REGISTRO ELETTRONICO che verrà fornito alla "OLD SPORT COMPANY", sarà quind
 
 Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo la gestione burocratica dell'insegnante.***2**
 
-*Aventi come sistema operativo : Apple o Android.***1**
+*****Aventi come sistema operativo : Apple o Android.***1**
 
-*Ogni docente potrà accedere esclusivamente ai dati riguardanti le sue classi e le sue materie.***2**
+*****Ogni docente potrà accedere esclusivamente ai dati riguardanti le sue classi e le sue materie.***2**
 
 
 
