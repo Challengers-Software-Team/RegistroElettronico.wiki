@@ -31,14 +31,22 @@ Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo
 
 
 # Risultati attesi (Azienda Committente)
-Il progetto sarà diviso in front-hand e back-hand. I dati degli studenti verranno salvati in un database grazie all'aiuto del programmatore back-hand, mentre il programmatore che si occupa della parte front-hand sarà colui che implementerà un interfaccia nel nostro programma. 
-Ci saranno 4 tipi di login diversi in base alle categorie assegnate alla consegna delle credenziali di accesso:
--Uno studente può accedere ai suoi voti, alle sue assenze e alle note ma non può modificare nessun dato
--Un genitore può accedere ai voti, alle assenze e alle note prese dal proprio figlio e non può modificare nessun dato
--Un insegnante invece può inserire voti, note, assenze e ritardi inerenti ad un alunno
--Il preside può invece accedere e modificare tutti i dati riguardanti sia studenti che insegnanti.
+All'interno del nostro team,che ha come obiettivo,quello di ottenere sempre il meglio,per poter soddisfare a pieno i nostri clienti, abbiamo deciso di suddividere il progetto in due parti di fondamentale importanza : **front-hand e back-hand!**
 
-I voti appariranno a tutto schermo e si potranno visualizzare tutti i voti inseriti durante l'anno, stessa cosa con assenze e ritardi.
+Questo vorrà dire che, i dati specifici di ogni singolo studente, verranno salvati all'interno di un Database, tutto ciò sarà possibile per via della programmazione effettuata dal nostro specialista, che definiamo "back-hand", invece della parte del "front-hand" se ne prenderà carico un altro dei nostri specialisti che si occuperà dell'implementazione dell'interfaccia grafica del software,che in seguito verrà utilizzata dall'utente. Questo tipo di interfaccia,sarà molto intuitiva e semplice da utilizzare, progettata appositamente per tutti i tipi di utenti. 
+
+Inoltre nella Home del software verrà richiesta un'autenticazione attraverso l'utilizzo di un username e di una password, assegnate al momento della consegna delle credenziali di accesso. 
+In fase di autenticazione da parte di un utente, potranno avvenire 4 tipi diversi di log-in, stabiliti dall'amministrazione software, rispettando dei criteri prestabiliti. 
+Si potranno verificare quindi le seguenti situazioni:  
+- Uno studente, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> Non gli sarà consentito modificare nessun dato.
+
+- Un genitore, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> Non gli sarà consentito modificare nessun dato.
+
+- Un docente, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> Gli sarà consentito di modificare ogni dato.
+
+- Il preside,o suo delegato, potrà accedere al registro elettronico e modificare tutti i dati riguardanti gli studenti e i docenti.
+
+
 
 # Obbiettivi
 
