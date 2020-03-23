@@ -2,6 +2,7 @@
 L'obiettivo di questo progetto ha come scopo quello di modernizzare e rendere più efficiente l'utilizzo del Registro Cartaceo, in uso negli Istituti Scolastici, sostituendolo con quello Elettronico. 
 
 Il software, potrà essere utilizzato da 4 diverse categorie di utenti : Preside, Docente, Genitore e Alunno.
+
 Ogni individuo avrà accesso ad informazioni diverse in base ai permessi che lo sviluppatore avrà attribuito a quel tipo di categoria.
 
 Il nuovo registro scolastico, sarà dunque come specificato prima, elettronico, implementato su una piattaforma on-line, che la scuola italiana ha adottato in base a disposizioni di legge.
