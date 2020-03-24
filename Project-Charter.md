@@ -119,6 +119,8 @@ Ad ogni individuo è stato assegnato un ruolo :
 **- Front-End Developer :** Benvenuti Alessandro
 
 **- Full-Stack Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei 
+
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Risorse.PNG)
  
 *Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor ed un collegamento ad Internet.*
 
