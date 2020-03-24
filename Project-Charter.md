@@ -141,7 +141,8 @@ Ad ogni individuo è stato assegnato un ruolo :
  
 *Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor ed un collegamento ad Internet.*
 
-# Matrice delle Resposnibilta' (RACI)
+# Matrice delle Resposnibilta'(RACI)
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/RACI.PNG)
 
 # Pianificazione temporale
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/ProjectManagementPlan.png)
