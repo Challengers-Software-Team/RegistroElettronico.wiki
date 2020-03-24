@@ -104,11 +104,24 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei). 
 Ad ogni individuo è stato assegnato un ruolo :
  
-**- Project Manager : ** Bozzo Gianluca
+**- Project Manager :** Bozzo Gianluca 
 
 **- Tech Manager :** Gradinaru Andrei
 
 **- Lead Designer :** Benvenuti Alessandro
+
+**Tester :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei
+
+**Documentation Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei
+
+**Back-End Developer :** Gradinaru Andrei
+
+**Front-End Developer :** Benvenuti Alessandro
+
+**Full-Stack Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei 
+ 
+   
+ 
 
 
 
