@@ -125,7 +125,7 @@ Ad ogni individuo è stato assegnato un ruolo :
 # Matrice delle Resposnibilta' (RACI)
 
 # Pianificazione temporale
-![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Project_Management_Plan.png)
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/ProjectManagementPlan.png)
 
 # Analisi dei rischi
 
