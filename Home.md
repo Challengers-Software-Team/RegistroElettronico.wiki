@@ -3,7 +3,7 @@ Il gruppo "Challengers-Software-Team", è un organizzazione stabilitasi inizialm
 
 Questo invincibile Team è stato creato per poter offrire la massima qualità ed eccellenza, frutto di numerosi studi e specializzazioni, che rendono l'operato sempre all'avanguardia delle aspettative.
 
-**Questo solido Team è composto principalmente da 3 individui : **
+**Questo solido Team è composto principalmente da 3 individui :**
 - Benvenuti Alessandro
 - Bozzo Gianluca
 - Gradinaru Andrei
