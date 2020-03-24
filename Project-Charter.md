@@ -102,9 +102,12 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 
 # Analisi Risorse
 Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei). 
-Ad ogni individuo è stato assegnato un ruolo : 
+Ad ogni individuo è stato assegnato un ruolo :
+ 
 **- Project Manager : ** Bozzo Gianluca
+
 **- Tech Manager :** Gradinaru Andrei
+
 **- Lead Designer :** Benvenuti Alessandro
 
 
