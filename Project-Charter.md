@@ -86,13 +86,11 @@ Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabi
 
 # Ambito 
 L'azienda cliente, la Old Sport Company, conoscendo la nostra esperienza nel settore della progettazione e della programmazione di Software, ci ha affidato questo progetto con l'aspettativa di ottenere un risultato finale di eccellente efficienza e qualità.
-Per poter ambire a questo risultato, abbiamo lavorato con costanza e determinazione, il progetto è cominciato attraverso un primo colloquio con il cliente,che ci ha consentito di apprendere a pieno le sue aspettative nei nostri confronti.
-Successivamente ci siamo occupati dell'organizzazione del lavoro, dalla fase progettuale a quella vera e propria di programmazione e sviluppo del lavoro che, dato l'interesse del cliente verso di noi e verso il nostro operato, abbiamo deciso di condividere passo per passo con lui, consentendoci quindi di poter testare più volte il Software in fase di progettazione, adattandolo sempre di più alle sue esigenze e personalizzarlo in base alle sue preferenze. 
-Abbiamo inoltre prestato notevole attenzione durante la progettazione dell'interfaccia grafica del registro elettronico.
-Essa infatti sarà utilizzata da tutti gli utenti in prima persona e proprio per questo l'abbiamo resa impeccabile e funzionale in tutti i suoi aspetti. 
-Successivamente ci siamo occupati di effettuare tutte le prove del caso, che hanno riportato solo risultati positivi e che quindi, infine ci hanno consentito di consegnare con grande soddisfazione il progetto concluso al cliente.
-
-
+Per poter ambire a questo risultato, dovremo lavorare con costanza e determinazione, il progetto è cominciato attraverso un primo colloquio con il cliente,che ci ha consentito di apprendere a pieno le sue aspettative nei nostri confronti.
+Successivamente ci occuperemo dell'organizzazione del lavoro, dalla fase progettuale a quella vera e propria di programmazione e sviluppo del lavoro che, dato l'interesse del cliente verso di noi e verso il nostro operato, abbiamo deciso che condivideremo lo sviluppo passo passo con lui, consentendoci quindi di poter testare più volte il Software in fase di progettazione, adattandolo sempre di più alle sue esigenze e personalizzarlo in base alle sue preferenze. 
+Presteremo inoltre notevole attenzione durante la progettazione dell'interfaccia grafica del registro elettronico.
+Essa infatti sarà utilizzata da tutti gli utenti in prima persona e proprio per questo la renderemo funzionale in tutti i suoi aspetti. 
+Successivamente ci occuperemo di effettuare tutti i test finali, e se riporteranno risultati positivi consegneremo il software al nostro cliente.
 
 # WBS 
 
