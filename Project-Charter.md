@@ -120,13 +120,7 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 **- Full-Stack Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei 
  
-   
- 
-
-
-
-3x Sviluppatori codice/Manuali (Gradinaru, Bozzo, Benvenuti)
-Saranno necessari 1 PC e un metodo di accesso a internet per ogni sviluppatore.
+*Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor ed un collegamento ad Internet.*
 
 # Matrice delle Resposnibilta' (RACI)
 
