@@ -110,15 +110,15 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 **- Lead Designer :** Benvenuti Alessandro
 
-**Tester :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei
+**- Tester :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei
 
-**Documentation Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei
+**- Documentation Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei
 
-**Back-End Developer :** Gradinaru Andrei
+**- Back-End Developer :** Gradinaru Andrei
 
-**Front-End Developer :** Benvenuti Alessandro
+**- Front-End Developer :** Benvenuti Alessandro
 
-**Full-Stack Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei 
+**- Full-Stack Developer :** Benvenuti Alessandro,Bozzo Gianluca,Gradinaru Andrei 
  
    
  
