@@ -101,7 +101,7 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 # Procedure di verifica dell'avanzamento dei lavori
 
 # Analisi Risorse
-In totale saranno disponibili 3 persone, ogni persona (Gradinaru, Bozzo, Benvenuti) avra' piu' ruoli durante il corso dello sviluppo.
+Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei).
 
 * Tech Manager (Gradinaru)
 * Project Manager (Bozzo)
