@@ -96,8 +96,7 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 
 # WBS 
 
-![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/WBS.PNG)
-
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/WbsTeam.PNG)
 # Procedure di verifica dell'avanzamento dei lavori
 
 
