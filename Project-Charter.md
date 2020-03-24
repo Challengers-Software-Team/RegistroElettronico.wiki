@@ -138,7 +138,7 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Risorse.PNG)
  
-*Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor, un Gruppo di continuità(UPS), un Hard Disk esterno ed un collegamento ad Internet.*
+*Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor, un Gruppo di continuità(UPS), un Hard Disk esterno ed un collegamento alla rete Internet.*
 
 # Matrice delle Resposnibilta'(RACI)
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/RACI.PNG)
