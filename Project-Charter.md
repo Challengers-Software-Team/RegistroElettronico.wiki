@@ -101,11 +101,14 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 # Procedure di verifica dell'avanzamento dei lavori
 
 # Analisi Risorse
-Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei).
+Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei). 
+Ad ogni individuo è stato assegnato un ruolo : 
+**- Project Manager : ** Bozzo Gianluca
+**- Tech Manager :** Gradinaru Andrei
+**- Lead Designer :** Benvenuti Alessandro
 
-* Tech Manager (Gradinaru)
-* Project Manager (Bozzo)
-* Lead Designer (Benvenuti)
+
+
 3x Sviluppatori codice/Manuali (Gradinaru, Bozzo, Benvenuti)
 Saranno necessari 1 PC e un metodo di accesso a internet per ogni sviluppatore.
 
