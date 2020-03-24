@@ -138,7 +138,7 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Risorse.PNG)
  
-*Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor ed un collegamento ad Internet.*
+*Ogni individuo presente all'interno del Team avrà a disposizione una postazione di lavoro costituita da: un PC + secondo Monitor, un Gruppo di continuità(UPS), un Hard Disk esterno ed un collegamento ad Internet.*
 
 # Matrice delle Resposnibilta'(RACI)
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/RACI.PNG)
@@ -150,10 +150,28 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 All'interno di questo progetto, gli eventuali rischi e problemi che possono presentarsi, sono relativamente pochi, ancora minimi se, in fase di assemblaggio della postazione di lavoro si prendono le opportune precauzioni, come ad esempio la dislocazione ordinata e corretta dei cavi di collegamento, degli alimentatori e attraverso l'utilizzo di un Gruppo di continuità (UPS).
 Ogni membro del Team, avrà la comodità di poter lavorare dalla propria postazione di casa. 
-I possibili rischi che potrebbero verificarsi sono dunque questi:
-- Problemi tecnici (sostituzione PC)
-- Problemi di salute (malattia sviluppatori)
-- Calamita' naturali (corona virus)
-- Inesperienza team di sviluppo
+
+**I possibili rischi che potrebbero verificarsi sono dunque questi:**
+
+**-** Problemi tecnici alle apparecchiature Hardware
+
+**-** Problemi/bug legati ai Software
+
+**-** Possibili errori in fase di progettazione che forniscono risultati non conformi alle nostre aspettative
+
+**-** Possibili errori in fase di progettazione che forniscono risultati non conformi alle aspettative del cliente
+
+**-** Inesperienza Team di sviluppo in determinati campi
+
+**-** Superamento e ritardo nei tempi di consegna previsti
+
+**-** Eventuali problemi di salute per uno o più membri del Team
+
+**-** Problemi di collegamento alla rete Internet 
+
+**-** Calamita' naturali
+
+**-** Superamento del Budget messo a disposizione
+
 
 # Analisi dei costi
