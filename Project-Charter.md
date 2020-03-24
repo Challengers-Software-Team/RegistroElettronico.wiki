@@ -100,6 +100,23 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 
 # Procedure di verifica dell'avanzamento dei lavori
 
+
+ 1. Definizione Richiesta del Cliente
+ 2. Project Charter
+ 3. Contratto
+ 4. Selezione del team di sviluppo software 
+ 5. Definizione test di sistema
+ 6. Manuale utilizzo software  
+ 7. Inizio test funzionali 
+ 8. Revisione codice 
+ 9. Revisione Manuale 
+10. Test dopo la revisione del codice 
+11. Manuale di installazione
+12. Dimostrazione al cliente 
+13. Formazione amministratori esterni per l'applicazione 
+14. Installazione software nelle strutture scolastiche
+15. Consegna finale e chiusura del progetto 
+
 # Analisi Risorse
 Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei). 
 Ad ogni individuo è stato assegnato un ruolo :
