@@ -77,31 +77,12 @@ Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabi
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Attori principali e il loro ruolo (STAKEHOLDERS) 
-
-* Project Manager : Benvenuti, Bozzo, Gradinaru
-* Cliente : Old Sport Company
-* Sviluppatori : Benvenuti, Bozzo, Gradinaru
-* Autori documentazione : Benvenuti, Bozzo, Gradinaru
-* Utenti : Alunni professori e genitori che utilizzeranno il registro
+# Attori Principali e loro ruolo (STAKEHOLDERS)
+- Project Manager : Benvenuti, Bozzo, Gradinaru
+- Cliente : Old Sport Company
+- Sviluppatori : Benvenuti, Bozzo, Gradinaru
+- Autori documentazione : Benvenuti, Bozzo, Gradinaru
+- Utenti : Alunni professori e genitori che utilizzeranno il registro
 
 # Ambito 
 
