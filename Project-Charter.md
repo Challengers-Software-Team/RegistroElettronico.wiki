@@ -62,7 +62,7 @@ In fase di autenticazione da parte di un utente, potranno avvenire 4 tipi divers
 
 **Dati studente** : 
 
-
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Dati.PNG)
 
 # Attori Principali e loro ruolo (STAKEHOLDERS)
 - Project Manager : Challengers-Software-Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei)
@@ -72,9 +72,10 @@ In fase di autenticazione da parte di un utente, potranno avvenire 4 tipi divers
 - Utenti : Presidi, Docenti, Genitori/tutori, Alunni
 
 # Ambito 
-L'azienda cliente, la Old Sport Company, conoscendo la nostra esperienza nel settore della progettazione e della programmazione di Software, ci ha affidato questo progetto con l'aspettativa di ottenere un risultato finale di eccellente efficienza e qualità.
+L'azienda cliente, la "Old Sport Company", conoscendo la nostra esperienza nel settore della progettazione e della programmazione di Software, ci ha affidato questo progetto con l'aspettativa di ottenere un risultato finale di eccellente efficienza e qualità.
 Per poter ambire a questo risultato, dovremo lavorare con costanza e determinazione, il progetto è cominciato attraverso un primo colloquio con il cliente,che ci ha consentito di apprendere a pieno le sue aspettative nei nostri confronti.
-Successivamente ci occuperemo dell'organizzazione del lavoro, dalla fase progettuale a quella vera e propria di programmazione e sviluppo del lavoro che, dato l'interesse del cliente verso di noi e verso il nostro operato, abbiamo deciso che condivideremo lo sviluppo passo passo con lui, consentendoci quindi di poter testare più volte il Software in fase di progettazione, adattandolo sempre di più alle sue esigenze e personalizzarlo in base alle sue preferenze. 
+
+Successivamente ci occuperemo dell'organizzazione del lavoro, dalla fase progettuale a quella vera e propria di programmazione e di sviluppo che, dato l'interesse dimostrato dal cliente verso di noi e verso il nostro operato, abbiamo deciso di condividere con lui, consentendoci quindi di poter testare più volte il Software in fase di progettazione, adattandolo sempre di più alle sue esigenze e personalizzarlo in base alle sue preferenze. 
 Presteremo inoltre notevole attenzione durante la progettazione dell'interfaccia grafica del registro elettronico.
 Essa infatti sarà utilizzata da tutti gli utenti in prima persona e proprio per questo la renderemo funzionale in tutti i suoi aspetti. 
 Successivamente ci occuperemo di effettuare tutti i test finali, e se riporteranno risultati positivi consegneremo il software al nostro cliente.
@@ -82,12 +83,12 @@ Successivamente ci occuperemo di effettuare tutti i test finali, e se riporteran
 # WBS 
 
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/WbsTeam.PNG)
+
 # Procedure di verifica dell'avanzamento dei lavori
 
-
- 1. Definizione Richiesta del Cliente
+ 1. Definizione della richiesta del Cliente
  2. Project Charter
- 3. Contratto
+ 3. Stipula del Contratto
  4. Selezione del team di sviluppo software 
  5. Definizione test di sistema
  6. Manuale utilizzo software  
@@ -103,7 +104,8 @@ Successivamente ci occuperemo di effettuare tutti i test finali, e se riporteran
 
 # Analisi Risorse
 Per lo sviluppo e la progettazione del Registro Elettronico, abbiamo suddiviso il lavoro all'interno del nostro Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei). 
-Ad ogni individuo è stato assegnato un ruolo :
+
+**Ad ogni individuo è stato assegnato un ruolo :**
  
 **- Project Manager :** Bozzo Gianluca 
 
@@ -134,7 +136,8 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 # Analisi dei rischi
 
-All'interno di questo progetto, gli eventuali rischi e problemi che possono presentarsi, sono relativamente pochi, ancora minimi se, in fase di assemblaggio della postazione di lavoro si prendono le opportune precauzioni, come ad esempio la dislocazione ordinata e corretta dei cavi di collegamento, degli alimentatori e attraverso l'utilizzo di un Gruppo di continuità (UPS).
+All'interno di questo progetto, gli eventuali rischi e problemi che possono presentarsi, sono relativamente pochi, ancora minimi se, in fase di assemblaggio della postazione di lavoro verranno adottate le opportune precauzioni, come ad esempio la dislocazione ordinata e corretta dei cavi di collegamento, degli alimentatori e attraverso l'utilizzo di un Gruppo di continuità (UPS).
+
 Ogni membro del Team, avrà la comodità di poter lavorare dalla propria postazione di casa. 
 
 **I possibili rischi che potrebbero verificarsi sono dunque questi:**
@@ -158,7 +161,6 @@ Ogni membro del Team, avrà la comodità di poter lavorare dalla propria postazi
 - Calamita' naturali
 
 - Superamento del Budget messo a disposizione
-
 
 # Analisi dei costi
 
