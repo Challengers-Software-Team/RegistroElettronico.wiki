@@ -96,6 +96,8 @@ Successivamente ci siamo occupati di effettuare tutte le prove del caso, che han
 
 # WBS 
 
+![](WBS.png)
+
 # Procedure di verifica dell'avanzamento dei lavori
 
 # Analisi Risorse
