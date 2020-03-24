@@ -1,25 +1,25 @@
 # Idea (Azienda Committente) 
 L'obiettivo di questo progetto ha come scopo quello di modernizzare e rendere più efficiente l'utilizzo del Registro Cartaceo, in uso negli Istituti Scolastici, sostituendolo con quello Elettronico. 
 
-Il software, potrà essere utilizzato da 4 diverse categorie di utenti : Preside, Docente, Genitore e Alunno.
+**Il software, potrà essere utilizzato da 4 diverse categorie di utenti : Preside, Docente, Genitore e Alunno.**
 
-Ogni individuo avrà accesso ad informazioni diverse in base ai permessi che lo sviluppatore avrà attribuito a quel tipo di categoria.
+Ogni individuo avrà accesso ad informazioni diverse in base ai permessi che gli sviluppatori avranno attribuito a quel tipo di categoria.
 
-Il nuovo registro scolastico, sarà dunque come specificato prima, elettronico, implementato su una piattaforma on-line, che la scuola italiana ha adottato in base a disposizioni di legge.
+Il nuovo registro scolastico, sarà dunque come specificato prima, elettronico, implementato su una piattaforma on-line, che la Scuola Italiana ha adottato in base a disposizioni di legge.
 
 Vi si potrà accedere tramite PC, Tablet e Smartphone***1**, attraverso le credenziali di accesso univoco, fornite direttamente dalla segreteria didattica della scuola, costituite da un nome utente e da una password.
 
-Risulterà equivalente al registro tradizionale, ma con la differenza di poter offrire agli studenti e ai genitori la facoltà di poterlo consultare in qualsiasi momento della giornata in modo semplice e intuitivo. 
+Risulterà equivalente al registro tradizionale, ma con la differenza di poter offrire agli studenti e ai genitori la possibilità di poterlo consultare in qualsiasi momento della giornata in modo semplice e intuitivo. 
 
-Il REGISTRO ELETTRONICO che verrà fornito alla "OLD SPORT COMPANY", sarà quindi in grado di rendere visibili e sempre aggiornate informazioni riguardanti:
-- presenze e assenze;
-- voti delle interrogazioni e dei compiti in classe;
-- ritardi, uscite anticipate e giustificazioni;
-- compiti assegnati e verifiche programmate;
-- orario delle lezioni;
-- pagelle in formato elettronico;
-- note dei docenti;
-- comunicazioni scolastiche.
+**Il REGISTRO ELETTRONICO che verrà fornito alla "OLD SPORT COMPANY", sarà quindi in grado di rendere visibili e sempre aggiornate informazioni riguardanti:**
+- presenze e assenze
+- voti delle interrogazioni e dei compiti in classe
+- ritardi, uscite anticipate e giustificazioni
+- compiti assegnati e verifiche programmate
+- orario delle lezioni
+- pagelle in formato elettronico
+- note dei docenti
+- comunicazioni scolastiche
 
 Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo la gestione burocratica dell'insegnante.***2**
 
@@ -27,17 +27,18 @@ Garantendo inoltre una certa trasparenza sulle attività scolastiche e snellendo
 
 *Ogni docente potrà accedere esclusivamente ai dati riguardanti le sue classi e le sue materie.***2**
 
-
-
-
 # Risultati attesi (Azienda Committente)
-All'interno del nostro team,che ha come obiettivo,quello di ottenere sempre il meglio,per poter soddisfare a pieno i nostri clienti, abbiamo deciso di suddividere il progetto in due parti di fondamentale importanza : **front-hand e back-hand!**
+All'interno del nostro Team, che ha come obiettivo quello di ottenere sempre il meglio per poter soddisfare a pieno i nostri clienti, abbiamo deciso di suddividere il progetto in due parti di fondamentale importanza : **front-end e back-end!**
 
-Questo vorrà dire che, i dati specifici di ogni singolo studente, verranno salvati all'interno di un Database, tutto ciò sarà possibile per via della programmazione effettuata dal nostro specialista, che definiamo "back-hand", invece della parte del "front-hand" se ne prenderà carico un altro dei nostri specialisti che si occuperà dell'implementazione dell'interfaccia grafica del software,che in seguito verrà utilizzata dall'utente. Questo tipo di interfaccia,sarà molto intuitiva e semplice da utilizzare, progettata appositamente per tutti i tipi di utenti. 
+Questo vorrà dire che, i dati specifici di ogni singolo studente, verranno salvati all'interno di un Database, tutto ciò sarà possibile per via della programmazione "back-end", effettuata da uno dei nostri specialisti, mentre invece della parte del "front-end" se ne prenderà carico un altro dei nostri sviluppatori, che si occuperà dell'implementazione dell'interfaccia grafica del software,che in seguito verrà utilizzata dall'utente. 
+Questo tipo di interfaccia,sarà molto intuitiva e semplice da utilizzare, progettata appositamente per tutti i tipi di utenti. 
 
 Inoltre nella Home del software verrà richiesta un'autenticazione attraverso l'utilizzo di un username e di una password, assegnate al momento della consegna delle credenziali di accesso. 
+
 In fase di autenticazione da parte di un utente, potranno avvenire 4 tipi diversi di log-in, stabiliti dall'amministrazione software, rispettando dei criteri prestabiliti. 
-Si potranno verificare quindi le seguenti situazioni:  
+
+**Si potranno verificare quindi le seguenti situazioni:**  
+
 - Uno **studente**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> **Non gli sarà consentito modificare nessun dato.**
 
 - Un **genitore**, potrà accedere al registro elettronico e visionare: **presenze, assenze, valutazioni, ritardi, uscite anticipate, giustificazioni, compiti assegnati, verifiche programmate, orario delle lezioni, pagelle in formato elettronico, note dei docenti, comunicazioni scolastiche.** ---> **Non gli sarà consentito modificare nessun dato.**
@@ -46,14 +47,17 @@ Si potranno verificare quindi le seguenti situazioni:
 
 - Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e **gli sarà consentito modificare ogni dato riguardante gli studenti e i docenti.**
 
-
 # Obiettivi/Specifiche
 Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabiliti in fase di colloquio con il cliente: 
-- Dovrà consentire agli utenti di potersi collegare alla piattaforma in qualsiasi momento della giornata;
-- Dovrà avere un interfaccia grafica semplice, familiare ed intuitiva, per poterne facilitare l'utilizzo all'utente.
-- Dovrà essere in grado di effettuare ogni tipologia di login, questo poichè ogni tipo di utente ha degli specifici permessi.
-- Dovrà essere in grado di poter calcolare : la media delle valutazioni ottenute da ogni studente nelle relative materie e  la percentuale di ore di assenza che quest'ultimo ha effettuato.
-- Dovrà consentire di poter memorizzare i dati di tutti gli studenti;
+- Dovrà consentire agli utenti di potersi collegare alla piattaforma in qualsiasi momento della giornata
+
+- Dovrà avere un interfaccia grafica semplice, familiare ed intuitiva, per poterne facilitare l'utilizzo all'utente
+
+- Dovrà essere in grado di effettuare ogni tipologia di login, questo poichè ogni tipo di utente avrà degli specifici permessi
+
+- Dovrà essere in grado di poter calcolare : la media delle valutazioni ottenute da ogni studente nelle relative materie e  la percentuale di ore di assenza che quest'ultimo ha effettuato
+
+- Dovrà consentire di poter memorizzare i dati di tutti gli studenti
 
 **Dati studente** : 
 
