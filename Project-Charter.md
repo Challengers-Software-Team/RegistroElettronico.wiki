@@ -78,11 +78,11 @@ Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabi
 
 
 # Attori Principali e loro ruolo (STAKEHOLDERS)
-- Project Manager : Benvenuti, Bozzo, Gradinaru
-- Cliente : Old Sport Company
+- Project Manager : Challengers-Software-Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei)
+- Cliente : Old Sport Company(Ayoub Bettaieb, Alessio Hu, Francesco Targa)
 - Sviluppatori : Benvenuti, Bozzo, Gradinaru
-- Autori documentazione : Benvenuti, Bozzo, Gradinaru
-- Utenti : Alunni professori e genitori che utilizzeranno il registro
+- Autori Documentazione : Challengers-Software-Team(Benvenuti Alessandro, Bozzo Gianluca, Gradinaru Andrei)
+- Utenti : Presidi, Docenti, Genitori/tutori, Alunni
 
 # Ambito 
 
