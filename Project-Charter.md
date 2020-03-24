@@ -153,25 +153,25 @@ Ogni membro del Team, avrà la comodità di poter lavorare dalla propria postazi
 
 **I possibili rischi che potrebbero verificarsi sono dunque questi:**
 
-**-** Problemi tecnici alle apparecchiature Hardware
+- Problemi tecnici alle apparecchiature Hardware
 
-**-** Problemi/bug legati ai Software
+- Problemi/bug legati ai Software
 
-**-** Possibili errori in fase di progettazione che forniscono risultati non conformi alle nostre aspettative
+- Possibili errori in fase di progettazione che forniscono risultati non conformi alle nostre aspettative
 
-**-** Possibili errori in fase di progettazione che forniscono risultati non conformi alle aspettative del cliente
+- Possibili errori in fase di progettazione che forniscono risultati non conformi alle aspettative del cliente
 
-**-** Inesperienza Team di sviluppo in determinati campi
+- Inesperienza Team di sviluppo in determinati campi
 
-**-** Superamento e ritardo nei tempi di consegna previsti
+- Superamento e ritardo nei tempi di consegna previsti
 
-**-** Eventuali problemi di salute per uno o più membri del Team
+- Eventuali problemi di salute per uno o più membri del Team
 
-**-** Problemi di collegamento alla rete Internet 
+- Problemi di collegamento alla rete Internet 
 
-**-** Calamita' naturali
+- Calamita' naturali
 
-**-** Superamento del Budget messo a disposizione
+- Superamento del Budget messo a disposizione
 
 
 # Analisi dei costi
