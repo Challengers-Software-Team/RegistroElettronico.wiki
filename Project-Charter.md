@@ -144,6 +144,7 @@ Ad ogni individuo è stato assegnato un ruolo :
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/RACI.PNG)
 
 # Pianificazione temporale
+
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/ProjectManagementPlan.png)
 
 # Analisi dei rischi
@@ -175,3 +176,5 @@ Ogni membro del Team, avrà la comodità di poter lavorare dalla propria postazi
 
 
 # Analisi dei costi
+
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/Costi.PNG)
