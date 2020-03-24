@@ -48,7 +48,8 @@ In fase di autenticazione da parte di un utente, potranno avvenire 4 tipi divers
 - Il **preside**,**o** suo **delegato**, potrà accedere al registro elettronico e **gli sarà consentito modificare ogni dato riguardante gli studenti e i docenti.**
 
 # Obiettivi/Specifiche
-Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabiliti in fase di colloquio con il cliente: 
+**Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabiliti in fase di colloquio con il cliente: **
+
 - Dovrà consentire agli utenti di potersi collegare alla piattaforma in qualsiasi momento della giornata
 
 - Dovrà avere un interfaccia grafica semplice, familiare ed intuitiva, per poterne facilitare l'utilizzo all'utente
@@ -60,24 +61,6 @@ Dal Registro Elettronico ci attendiamo di ottenere i seguenti obiettivi prestabi
 - Dovrà consentire di poter memorizzare i dati di tutti gli studenti
 
 **Dati studente** : 
-
---> **fototessera**
-
---> Nome
-
---> Cognome
-
---> Sesso
-
---> Data di nascita
-
---> Luogo di nascita
-
---> Codice Fiscale 
-
---> Luogo di residenza
-
---> Indirizzo di residenza
 
 
 
