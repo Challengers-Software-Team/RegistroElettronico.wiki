@@ -148,11 +148,12 @@ Ad ogni individuo è stato assegnato un ruolo :
 
 # Analisi dei rischi
 
-In questo progetto i rischi sono molto bassi. In quanto ogni sviluppatore lavorera da casa, i rischi sono i seguenti:
-
-1. Problemi tecnici (sostituzione PC)
-2. Problemi di salute (malattia sviluppatori)
-3. Calamita' naturali (corona virus)
-4. Inesperienza team di sviluppo
+All'interno di questo progetto, gli eventuali rischi e problemi che possono presentarsi, sono relativamente pochi, ancora minimi se, in fase di assemblaggio della postazione di lavoro si prendono le opportune precauzioni, come ad esempio la dislocazione ordinata e corretta dei cavi di collegamento, degli alimentatori e attraverso l'utilizzo di un Gruppo di continuità (UPS).
+Ogni membro del Team, avrà la comodità di poter lavorare dalla propria postazione di casa. 
+I possibili rischi che potrebbero verificarsi sono dunque questi:
+- Problemi tecnici (sostituzione PC)
+- Problemi di salute (malattia sviluppatori)
+- Calamita' naturali (corona virus)
+- Inesperienza team di sviluppo
 
 # Analisi dei costi
