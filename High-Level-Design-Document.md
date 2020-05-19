@@ -23,3 +23,5 @@
 ### Funzioni:
 - Ogni utente che vuole usufruire del servizio deve accedervi attraverso l'utilizzo delle credenziali da inserire in due Aree di testo.
 - Utilizzo di un bottone per la connessione al registro elettronico e uno per la disconnessione.
+## Interazioni:
+-
