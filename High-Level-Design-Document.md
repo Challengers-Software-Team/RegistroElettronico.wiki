@@ -13,3 +13,4 @@
 - Utilizzo di Database e del linguaggio SQL.
 - Utilizzo dell'applicazione TomCat.
 - Utilizzo di Socket TCP. 
+- Utilizzo dei linguaggi HTML e CSS.
