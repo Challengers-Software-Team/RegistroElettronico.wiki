@@ -5,3 +5,11 @@
 - Possibilità di consultazione in qualsiasi momento della giornata in modo semplice e intuitivo.
 - Accesso al servizio da parte di più utenti nel medesimo momento.
 - Visualizzazione delle informazioni attraverso un'interfaccia grafica semplice, familiare ed intuitiva.
+## Specifiche Tecniche:
+- Utilizzo di un Flow Chart per poter organizzare il lavoro.
+- Utilizzo di diagrammi UML per poter organizzare il lavoro.
+- Utilizzo di Linguaggio Di Programmazione JAVA attraverso l'IDE NetBeans.
+- Utilizzo dell'applicazione Discord per i meeting.
+- Utilizzo di Database e del linguaggio SQL.
+- Utilizzo dell'applicazione TomCat.
+- Utilizzo di Socket TCP. 
