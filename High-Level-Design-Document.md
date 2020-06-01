@@ -40,3 +40,9 @@ Dopo aver effettuato l'accesso saranno disponibili questo elenco di interazioni 
 
 ### Invio Credenziali 
 **Funzioni** : 
+Le credenziali devono essere inviate al server tramite la GUI, con username e password
+
+### Ricevere 
+Funzioni : 
+L'utente riceve la risposta del server e appare a schermo la pagina principale del registro
+
