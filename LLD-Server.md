@@ -30,14 +30,16 @@ Questo permetterà all'utente medio di eseguire le operazioni senza problemi di 
 
 La nostra base sarà composta da diverse tabelle :
 
-Studente (Id Studente, Username, Password,  DataNascita, Residenza, Nazionalità, 			    ClasseAppartenenza )
-Insegnante (Id Insegnante, Username, Password, DataNascita, Residenza, Nazionalita, Classe)
+_Utenti_(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
 
-Voti(Voto, DataVoto , MateriaVoto, Descrizione, studente)
+_Studenti_ ()
 
-Classi (Sezione, NumAula, Piano)
+_Professori_()
 
-Assenze (Studente, DataAssenza, Giustificazione (Valore (true, false))
+_Valutazioni_ ()
+
+_Classi_ ()
+
 
 
 
