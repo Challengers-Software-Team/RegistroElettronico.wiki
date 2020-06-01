@@ -28,7 +28,7 @@ Questo permetterà all'utente medio di eseguire le operazioni senza problemi di 
 
 ## Base di Dati
 
-La nostra base sarà composta da diverse tabelle :
+La nostra base sarà composta due database e diverse tabelle :
 *In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 
 **_Utenti_**(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
