@@ -41,9 +41,12 @@ Dopo aver effettuato l'accesso saranno disponibili questo elenco di interazioni 
 Le credenziali devono essere inviate al server tramite la GUI, con username e password
 
 ### Ricevere 
-Funzioni : 
+**Funzioni** : 
 
 L'utente riceve la risposta del server e appare a schermo la pagina principale del registro
+
+**Interazioni** : 
+Riceve la pagina jsp dal thread creato in quel momento
 
 ## Server
 
