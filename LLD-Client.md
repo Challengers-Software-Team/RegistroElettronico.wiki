@@ -2,8 +2,11 @@ Low Level Design Client side
 
 
 Il Client side  è composta da un interfaccia grafica e due classi :
+
 •	Richiesta
+
 •	Ascolto
+
 •	Gui (Interfaccia grafica)
 
 Per sviluppare il progetto si utilizzerà il linguaggi di programmazione Java ed includeremo inoltre l’utilizzo delle servlet.
