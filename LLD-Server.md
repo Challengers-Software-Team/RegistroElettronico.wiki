@@ -49,6 +49,8 @@ In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 ### Database Password(Contiene i dati per il login degli utenti)
 
 **_Utenti_**(Username, Password, **Matricola**)
+Questa tabella serve per memorizzare le password e permettere di fare un login per gli utenti.
+Grazie alla matricola possiamo ricondurci ai dati dell'utente dell'altro database "BancaDati"
 
 Utilizzeremo il protocollo TCP per garantire l’invio sicuro e corretto dei nostri dati. Saranno inoltre protetti tramite algoritmi di crittografia.
 
