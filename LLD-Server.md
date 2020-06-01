@@ -32,7 +32,7 @@ La nostra base sarà composta due database e diverse tabelle :
 
 In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 
-### Database Banca Dati (Contiene i dati di tutte le persone che frequentano la scuola)
+### Database Banca Dati (Contiene i dati di tutta la scuola)
 
 **_Utenti_**(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
 
