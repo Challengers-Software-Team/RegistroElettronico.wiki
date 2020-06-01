@@ -46,9 +46,8 @@ In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 
 **_DistribuzioneInsegnanti_**(**Professore,CodiceCorso**)
 
-## Database Password
+### Database Password(Contiene i dati per il login degli utenti)
 
-Contiene i dati per il login degli utenti 
 
 
 Utilizzeremo il protocollo TCP per garantire l’invio sicuro e corretto dei nostri dati. Saranno inoltre protetti tramite algoritmi di crittografia.
