@@ -56,3 +56,4 @@ Grazie alla matricola possiamo inoltre ricondurci ai dati dell'utente dell'altro
 
 Utilizzeremo il protocollo TCP per garantire l’invio sicuro e corretto dei nostri dati. Saranno inoltre protetti tramite algoritmi di crittografia.
 
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/LLD%20SERVER.PNG)
