@@ -25,7 +25,7 @@ Il nostro socket richiederà l’autenticazione al socket del server che, se ric
 
 Sarà una classe che permetterà di ricevere dati dal nostro database, ci permetterà di ricevere e scaricare varie comunicazioni.
 
-All’interno della classe ci sarà un socket che permetterà la lettura dei dati in arrivo dal server e permetterà la scrittura sul nostro dispositivo.
+All’interno della classe ci sarà un socket che permetterà la lettura dei dati in arrivo dal server.
 
 
 
