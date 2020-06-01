@@ -41,7 +41,7 @@ La nostra base sarà composta da diverse tabelle :
 
 **_Classi_** (**CodiceCorso**, Specializzazione)
 
-**_DistribuzioneInsegnanti__**(Professore,CodiceCorso_)
+**_DistribuzioneInsegnanti_**(**Professore,CodiceCorso**)
 
 
 
