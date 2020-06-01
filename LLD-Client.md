@@ -32,6 +32,7 @@ All’interno della classe ci sarà un socket che permetterà la lettura dei dat
 ## GUI
 
 Avremo inoltre anche un interfaccia user friendly ovvero una GUI, gestita dal nostro browser tramite pagine JSP.
+
 Questa GUI dovrà essere facile da interpretare ed intuitiva.
 Mostrerà all’utente che utilizzerà l’applicazione una serie di bottoni cliccabili che permetteranno l’accesso ad una seri di funzioni diverse messe a disposizione dal server.
 Il carattere di scrittura che utilizzeremo sarà Arial Black.
