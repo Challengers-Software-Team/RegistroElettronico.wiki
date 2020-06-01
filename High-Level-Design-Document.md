@@ -22,12 +22,12 @@
 ## Client
 ### Funzioni:
 Ogni utente interagisce con una GUI per poter accedere al registro
-## Interazioni:
+### Interazioni:
 - Ogni utente che vuole usufruire del servizio deve accedervi attraverso l'utilizzo delle credenziali da inserire in due Aree di testo.
 - Utilizzo di un bottone per la connessione al registro elettronico e uno per la disconnessione.
 
 ## GUI : 
-Funzioni : 
+### Funzioni : 
 * L'utente avrà a disposizione due aree di testo in cui inserire nome utente e password
 * Un bottone per connettersi
 * Un bottone per disconnettersi 
