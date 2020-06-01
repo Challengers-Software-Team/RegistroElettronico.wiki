@@ -30,7 +30,9 @@ Questo permetterà all'utente medio di eseguire le operazioni senza problemi di 
 
 La nostra base sarà composta due database e diverse tabelle :
 
-*In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
+In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
+
+Database Banca Dati (Contiene i dati di tutte le persone che frequentano la scuola)
 
 **_Utenti_**(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
 
@@ -43,11 +45,6 @@ La nostra base sarà composta due database e diverse tabelle :
 **_Classi_** (**CodiceCorso**, Specializzazione)
 
 **_DistribuzioneInsegnanti_**(**Professore,CodiceCorso**)
-
-
-
-
-
 
 Utilizzeremo il protocollo TCP per garantire l’invio sicuro e corretto dei nostri dati. Saranno inoltre protetti tramite algoritmi di crittografia.
 
