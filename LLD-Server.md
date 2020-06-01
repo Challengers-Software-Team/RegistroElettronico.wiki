@@ -1,13 +1,13 @@
-Low Level Design Server Side
+# Low Level Design Server Side
 
 Il server side è composto da :
 
-Servlet
-Base di Dati
+**Servlet**
+**Base di Dati**
 
 
 
-Servlet
+## Servlet
  
 La nostra servlet gestirà tutto il flusso di richieste in entrata che gestirà tramite la creazione thread leggeri che permetterà lo smistamento delle richieste.
 Una volta ricevuta la richiesta la nostra servlet accederà alla base di dati e renderà disponibile il file richiesto presentandolo tramite una pagina JSP che sarebbe una pagina html scritta tramite Java.
@@ -20,7 +20,7 @@ Invio dei dati richiesti al client.
 
 
 
-Base di Dati
+## Base di Dati
 
 La nostra base sarà composta da diverse tabelle :
 
