@@ -33,7 +33,7 @@ La nostra base sarà composta da diverse tabelle :
 
 **_Utenti_**(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
 
-**_Studenti_ **(**Matricola**, _CodiceFiscale_, _CodiceCorso_)
+**_Studenti_**(**Matricola**, _CodiceFiscale_, _CodiceCorso_)
 
 **_Professori_**(**Matricola**, _CodiceFiscale_, Materia)
 
