@@ -31,17 +31,17 @@ Questo permetterà all'utente medio di eseguire le operazioni senza problemi di 
 La nostra base sarà composta da diverse tabelle :
 *In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 
-_Utenti_(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
+**_Utenti_**(Nome,Cognome,Sesso,DataNascita,LuogoNascita,**CodiceFiscale**,LuogoResidenza,IndirizzoResidenza)
 
-_Studenti_ (**Matricola**, _CodiceFiscale_, _CodiceCorso_)
+**_Studenti_ **(**Matricola**, _CodiceFiscale_, _CodiceCorso_)
 
-_Professori_(**Matricola**, _CodiceFiscale_, Materia)
+**_Professori_**(**Matricola**, _CodiceFiscale_, Materia)
 
-_Valutazioni_ (Voto, **Data, ID**, _MatricolaStudente, MatricolaProfessore_)
+**_Valutazioni_** (Voto, **Data, ID**, _MatricolaStudente, MatricolaProfessore_)
 
-_Classi_ (**CodiceCorso**, Specializzazione)
+**_Classi_** (**CodiceCorso**, Specializzazione)
 
-_DistribuzioneInsegnanti__(Professore,CodiceCorso_)
+**_DistribuzioneInsegnanti__**(Professore,CodiceCorso_)
 
 
 
