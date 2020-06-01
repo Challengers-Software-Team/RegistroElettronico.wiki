@@ -36,5 +36,5 @@ Assenze (Studente, DataAssenza, Giustificazione (Valore (true, false))
 
 
 
-Utilizzeremo il protocollo TCP per garantire l’invio corretto dei nostri dati. Saranno inoltre crittografati  tramite algoritmi di crittografia.
+Utilizzeremo il protocollo TCP per garantire l’invio sicuro e corretto dei nostri dati. Saranno inoltre protetti tramite algoritmi di crittografia.
 
