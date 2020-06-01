@@ -22,6 +22,7 @@ La servlet ad ogni richiesta di accesso contatterà la base di dati per verifica
 * Richiesta di invio dei dati personali
 
 
+
 ## Base di Dati
 
 La nostra base sarà composta da diverse tabelle :
