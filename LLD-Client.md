@@ -15,7 +15,7 @@ Inoltre utilizzeremo anche i linguaggi HTML5, CS3 , JSP.
 
 Richiesta
 
-Richiesta sarà la classe che ci premetterà di richiedere l’autenticazione alla nostra base di dati del registro elettronico.
+Richiesta sarà la classe che ci premetterà di eseguire le richieste(ad esempio autenticazione, visualizzazione voti ecc) alla nostra base di dati del registro elettronico.
 Utilizzeremo ovviamente vari socket per gestire richieste multiple.
 
 Il nostro socket richiederà l’autenticazione al socket del server che, se ricevute le giuste credenziali instaurerà una comunicazione e premetterà l’accesso.
