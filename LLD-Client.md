@@ -1,6 +1,6 @@
 # Low Level Design Client side
 
-Il Client side  è composta da un interfaccia grafica e due classi :
+Il Client è composto da un interfaccia grafica e due classi :
 
 * Richiesta
 
