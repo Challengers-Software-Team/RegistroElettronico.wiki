@@ -11,6 +11,8 @@ Il Client è composto da un interfaccia grafica e due classi :
 Per sviluppare il progetto si utilizzerà il linguaggio di programmazione Java.
 Inoltre utilizzeremo anche HTML5, CS3 , JSP.
 
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/LLD%20CLIENT.PNG)
+
 
 ## Richiesta
 
@@ -38,4 +40,3 @@ Mostrerà all’utente che utilizzerà l’applicazione una serie di bottoni cli
 Il carattere di scrittura che utilizzeremo sarà Arial Black.
 Ci sarà inoltre un bottone che permetterà il log out dall’applicazione.
 
-![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/LLD%20CLIENT.PNG)
