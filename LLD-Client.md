@@ -12,7 +12,7 @@ Per sviluppare il progetto si utilizzerà il linguaggio di programmazione Java.
 Inoltre utilizzeremo anche HTML5, CS3 , JSP.
 
 
-Richiesta
+## Richiesta
 
 Richiesta sarà la classe che ci premetterà di eseguire le richieste(ad esempio autenticazione, visualizzazione voti ecc) alla nostra base di dati del registro elettronico.
 Utilizzeremo socket TCP per gestire la comunicazione.
@@ -21,7 +21,7 @@ Il nostro socket richiederà l’autenticazione al socket del server che, se ric
 
 
 
-Ascolto
+## Ascolto
 
 Sarà una classe che permetterà di ricevere dati dal nostro database, ci permetterà di ricevere e scaricare varie comunicazioni.
 
@@ -29,7 +29,7 @@ All’interno della classe ci sarà un socket che permetterà la lettura dei dat
 
 
 
-GUI
+## GUI
 
 Avremo inoltre anche un interfaccia user friendly ovvero una GUI.
 
