@@ -7,4 +7,5 @@ Il  Low Level Design (LLD) è un processo di progettazione che serve per stabili
 Il nostro documento LLD si dividerà in due categorie principali :
 
 LLD Client side
+
 LLD Server side
