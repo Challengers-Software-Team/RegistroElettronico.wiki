@@ -39,4 +39,4 @@ Dopo aver effettuato l'accesso saranno disponibili questo elenco di interazioni 
 * Bottone che, una volta cliccato mostra i compiti assegnati nella settimana
 
 ### Invio Credenziali 
-**Funzioni : **
+**Funzioni** : 
