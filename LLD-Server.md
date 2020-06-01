@@ -23,7 +23,7 @@ La servlet ad ogni richiesta di accesso contatterà la base di dati per verifica
 * Aggiunta valutazioni (Solo da parte degli insegnanti)
 
 Le richieste e l'aggiunta delle valutazioni verranno facilitate tramite l'utilizzo di un interfaccia JSP. 
-Questo permetterà all'utente mdedio di eseguire le operazioni senza problemi di comprensione.
+Questo permetterà all'utente medio di eseguire le operazioni senza problemi di comprensione.
 
 
 ## Base di Dati
