@@ -19,7 +19,7 @@
 ![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/HLD.PNG)
 
 # Funzioni e Interazioni
-## Client
+
 ### Funzioni:
 Ogni utente interagisce con una GUI per poter accedere al registro
 ### Interazioni:
@@ -50,5 +50,4 @@ L'utente riceve la risposta del server e appare a schermo la pagina principale d
 
 Riceve la pagina jsp dal thread creato in quel momento
 
-## Server
 
