@@ -16,6 +16,7 @@
 - Utilizzo dei linguaggi HTML e CSS.
 # Suddivisione in Blocchi
 
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/HLD.PNG)
 
 # Funzioni e Interazioni
 ## Client
