@@ -38,3 +38,4 @@ Mostrerà all’utente che utilizzerà l’applicazione una serie di bottoni cli
 Il carattere di scrittura che utilizzeremo sarà Arial Black.
 Ci sarà inoltre un bottone che permetterà il log out dall’applicazione.
 
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/LLD%20CLIENT.PNG)
