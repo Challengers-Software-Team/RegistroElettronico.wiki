@@ -15,7 +15,7 @@
 - Utilizzo di Socket TCP. 
 - Utilizzo dei linguaggi HTML e CSS.
 # Suddivisione in Blocchi
-/////
+
 
 # Funzioni e Interazioni
 ## Client
