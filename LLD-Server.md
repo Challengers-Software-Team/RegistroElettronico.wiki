@@ -51,7 +51,6 @@ In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 **_Utenti_**(Username, Password, **Matricola**)
 
 Questa tabella serve per memorizzare le password e permettere di fare un login per gli utenti.
-
 Grazie alla matricola possiamo ricondurci ai dati dell'utente dell'altro database "BancaDati"
 
 
