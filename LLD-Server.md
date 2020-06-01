@@ -29,6 +29,8 @@ Questo permetterà all'utente medio di eseguire le operazioni senza problemi di 
 
 ## Base di Dati
 
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/SchemaER.png)
+
 La nostra base sarà composta due database e diverse tabelle :
 
 In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
