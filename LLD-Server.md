@@ -25,6 +25,7 @@ La servlet ad ogni richiesta di accesso contatterà la base di dati per verifica
 Le richieste e l'aggiunta delle valutazioni verranno facilitate tramite l'utilizzo di un interfaccia JSP. 
 Questo permetterà all'utente medio di eseguire le operazioni senza problemi di comprensione.
 
+![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/LLD%20SERVER.PNG)
 
 ## Base di Dati
 
@@ -56,4 +57,4 @@ Grazie alla matricola possiamo inoltre ricondurci ai dati dell'utente dell'altro
 
 Utilizzeremo il protocollo TCP per garantire l’invio sicuro e corretto dei nostri dati. Saranno inoltre protetti tramite algoritmi di crittografia.
 
-![](https://github.com/Challengers-Software-Team/RegistroElettronico/blob/master/LLD%20SERVER.PNG)
+
