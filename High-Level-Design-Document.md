@@ -17,7 +17,7 @@
 # Suddivisione in Blocchi
 /////
 ## Client
-## Server
+
 # Funzioni e Interazioni
 ## Client
 ### Funzioni:
@@ -45,4 +45,6 @@ Le credenziali devono essere inviate al server tramite la GUI, con username e pa
 ### Ricevere 
 Funzioni : 
 L'utente riceve la risposta del server e appare a schermo la pagina principale del registro
+
+## Server
 
