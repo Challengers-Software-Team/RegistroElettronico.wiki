@@ -33,10 +33,9 @@ Ogni utente interagisce con una GUI per poter accedere al registro
 
 Dopo aver effettuato l'accesso saranno disponibili questo elenco di interazioni :
 
-* Bottone che, una volta cliccato mostra le assenze 
 * Bottone che, una volta cliccato mostra le valutazioni 
-* Bottone che, una volta cliccato mostra i compiti assegnati nella settimana
-
+* Bottone che, una volta cliccato mostra i dati della classe
+* Bottone che, una volta cliccato mostra i dati personali
 ### Invio Credenziali 
 **Funzioni** : 
 Le credenziali devono essere inviate al server tramite la GUI, con username e password
