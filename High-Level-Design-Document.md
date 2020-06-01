@@ -16,7 +16,6 @@
 - Utilizzo dei linguaggi HTML e CSS.
 # Suddivisione in Blocchi
 /////
-## Client
 
 # Funzioni e Interazioni
 ## Client
