@@ -10,7 +10,7 @@ Il Client side  è composta da un interfaccia grafica e due classi :
 •	Gui (Interfaccia grafica)
 
 Per sviluppare il progetto si utilizzerà il linguaggi di programmazione Java.
-Inoltre utilizzeremo anche il linguaggio HTML5, CS3 , JSP.
+Inoltre utilizzeremo anche i linguaggi HTML5, CS3 , JSP.
 
 
 Richiesta
