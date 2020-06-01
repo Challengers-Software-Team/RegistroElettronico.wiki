@@ -18,8 +18,8 @@ La servlet ad ogni richiesta di accesso contatterà la base di dati per verifica
 
 * Logout (che termina la connessione con il server)
 * Aggiunta dati nel database (Solo se dotati dei permessi necessari)
-* Invio dei dati richiesta valutazioni
-* Invio dei dati personali
+* Richiesta di invio dei dati richiesta valutazioni
+* Richiesta di invio dei dati personali
 
 
 ## Base di Dati
