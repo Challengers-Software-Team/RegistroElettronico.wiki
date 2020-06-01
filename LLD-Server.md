@@ -47,6 +47,8 @@ In Grassetto sono indicate le chiavi primarie, in corsivo le chiavi esterne.
 
 **_DistribuzioneInsegnanti_**(**Professore,CodiceCorso**)
 
+**_Presidi_** (**Matricola**, _CodiceFiscale_)
+
 ### Database Password(Contiene i dati per il login degli utenti)
 
 **_Utenti_**(Username, Password, **Matricola**)
