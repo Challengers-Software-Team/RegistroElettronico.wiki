@@ -13,10 +13,10 @@ La nostra Servlet si occuperà della gestione di tutto il flusso di richieste in
 Una volta ricevuta la richiesta la nostra Servlet accederà alla base di dati e renderà disponibile il file richiesto presentandolo tramite una pagina JSP che sarebbe una pagina html scritta tramite Java.
  
 Funzionamento :
-La servlet ad ogni richiesta di accesso contatterà la base di dati per verificare i dati. Se l’utente è autorizzato si crea un nuovo utente attivo, e di conseguenza si crea un nuovo thread tcp che rimanein ascolto del client. Ricevuta la sua richiesta il thread utilizzerà il metodo della classe desiderato dal client.
- La servlet avrà a disposizione queste funzioni :
+La Servlet ad ogni richiesta di accesso contatterà la base di dati per verificare i dati. Se l’utente è autorizzato si crea un nuovo utente attivo, e di conseguenza si crea un nuovo thread TCP che rimane in ascolto del Client. Ricevuta la sua richiesta il thread utilizzerà il metodo della classe desiderato dal Client.
+ La Servlet avrà a disposizione queste funzioni :
 
-* Logout (che termina la connessione con il server)
+* Logout (Che termina la connessione con il server)
 * Aggiunta dati nel database (Solo se dotati dei permessi necessari)
 * Richiesta valutazioni  (Invia le valutazioni al client)
 * Richiesta dati personali  (Invia dati personali al client)
