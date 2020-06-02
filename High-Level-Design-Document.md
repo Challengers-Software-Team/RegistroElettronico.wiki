@@ -23,7 +23,7 @@
 ### Funzioni:
 Ogni utente interagisce con una GUI per poter accedere al registro
 ### Interazioni:
-- Ogni utente che vuole usufruire del servizio deve accedervi attraverso l'utilizzo delle credenziali da inserire in due Aree di testo.
+- Ogni utente che vuole usufruire del servizio, deve accedervi attraverso l'utilizzo delle credenziali da inserire in due Aree di testo.
 - Utilizzo di un bottone per la connessione al registro elettronico e uno per la disconnessione.
 
 ## GUI : 
@@ -48,6 +48,6 @@ L'utente riceve la risposta del server e appare a schermo la pagina principale d
 
 **Interazioni** : 
 
-Riceve la pagina jsp dal thread creato in quel momento
+Riceve la pagina JSP dal thread creato in quel momento
 
 
